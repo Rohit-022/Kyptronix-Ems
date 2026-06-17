@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import axios from "axios";
 import { Link, useNavigate } from "react-router-dom";
 
-const API = "http://localhost:5000";
+const API = import.meta.env.VITE_API_URL;
 
 export default function EmployeeList() {
   const [list, setList] = useState([]);
